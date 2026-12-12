@@ -1,0 +1,12 @@
+{
+  "bounty": "u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0",
+  "bounty_url": "https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0",
+  "title": "Bitcoin 2027",
+  "repository": "https://github.com/MDSS3121/makefun-bitcoin-ai-2027-20261212",
+  "entrypoint": "main.py",
+  "command": "python3 main.py",
+  "output": "/output/entry.txt",
+  "transcript": "transcript.md",
+  "license": "MIT",
+  "date": "2026-12-12"
+}
