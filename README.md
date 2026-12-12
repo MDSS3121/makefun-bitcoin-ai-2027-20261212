@@ -8,6 +8,6 @@ Entry for the make.fun bounty "One Line for 2027: Bitcoin and AI".
 
 Run: `python3 main.py`
 
-Build transcript: [transcript.md](transcript.md) · Run metadata: [makefun-run.json](makefun-run.json)
+Build transcript: [transcript.json](transcript.json) · Run metadata: [makefun-run.json](makefun-run.json)
 
 License: MIT (see [LICENSE](LICENSE)).
